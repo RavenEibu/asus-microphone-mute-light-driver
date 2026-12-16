@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/SYS--03-Linux_%26_Hardware-4CC9F0?style=flat-square&labelColor=0D1117" alt="SYS-03"></a>
-  <img src="https://img.shields.io/badge/platform-Linux_(asus--nb--wmi)-2A313C?style=flat-square&labelColor=0D1117" alt="Platform">
-  <img src="https://img.shields.io/badge/stack-Shell_%C2%B7_systemd_%C2%B7_udev-2A313C?style=flat-square&labelColor=0D1117" alt="Stack">
-  <img src="https://img.shields.io/github/license/RavenEibu/asus-microphone-mute-light-driver?style=flat-square&labelColor=0D1117&color=2A313C" alt="License">
+  <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/SYS--03-Linux_%26_Hardware-FF9830?style=flat-square&labelColor=0A0604" alt="SYS-03"></a>
+  <img src="https://img.shields.io/badge/platform-Linux_(asus--nb--wmi)-3B2318?style=flat-square&labelColor=0A0604" alt="Platform">
+  <img src="https://img.shields.io/badge/stack-Shell_%C2%B7_systemd_%C2%B7_udev-3B2318?style=flat-square&labelColor=0A0604" alt="Stack">
+  <img src="https://img.shields.io/github/license/RavenEibu/asus-microphone-mute-light-driver?style=flat-square&labelColor=0A0604&color=3B2318" alt="License">
 </p>
 
 # ASUS Mic-Mute LED — Linux driver/installer
