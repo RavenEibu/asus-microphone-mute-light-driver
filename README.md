@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://raveneibu.github.io/#project-asus-microphone-mute-light-driver">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset=".github/banner-light.png">
-      <img src=".github/banner-dark.png" width="100%" alt="ASUS Mic-Mute LED Driver: sync keyboard mute LED with Linux audio capture state">
-    </picture>
+    <img src=".github/banner.png" width="100%" alt="ASUS Mic-Mute LED: keeps the mute key light in sync with the microphone, on Linux">
   </a>
 </p>
 
